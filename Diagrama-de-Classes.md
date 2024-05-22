@@ -1,1 +1,1 @@
-![image](https://github.com/ThauanViana/Projeto---Web-Crawler/assets/97410682/d3df3e2f-ce09-4b9c-9078-79f940204dd2)
+![image](https://github.com/ThauanViana/Projeto---Web-Crawler/assets/97410682/0a819c60-6e9f-49f4-b7a1-0b443bed1c29)

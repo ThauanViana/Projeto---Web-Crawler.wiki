@@ -1,6 +1,6 @@
 ## Web Crawler
 
-* [Home](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki)
+* [Home](https://github.com/ThauanViana/Projeto---Web-Crawler/wiki)
 ---
 * [Diagrama de Casos de Uso](https://github.com/ThauanViana/Projeto---Web-Crawler/wiki/Diagrama-de-Casos-de-Uso)
 ---

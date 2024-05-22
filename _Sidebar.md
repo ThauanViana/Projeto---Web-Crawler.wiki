@@ -14,7 +14,7 @@
 * [Diagrama de Estados | Classe Busca ](https://github.com/ThauanViana/Projeto---Web-Crawler/wiki/Diagrama-de-Estados-%7C-Classe-Busca)
 * [Diagrama de Estados | Classe Analiza ](https://github.com/ThauanViana/Projeto---Web-Crawler/wiki/Diagrama-de-Estados-%7C-Classe-Analiza)
 ---
-* [Diagrama de Atividades | Cadastro de Aluno ](https://github.com/ThauanViana/Projeto---Web-Crawler/wiki/Diagrama-de-Atividades)
+* [Diagrama de Atividades ](https://github.com/ThauanViana/Projeto---Web-Crawler/wiki/Diagrama-de-Atividades)
 ---
 * [Diagrama de Implantação ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Implanta%C3%A7%C3%A3o)
 

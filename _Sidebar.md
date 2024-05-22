@@ -5,13 +5,6 @@
 * [Diagrama de Casos de Uso](https://github.com/ThauanViana/Projeto---Web-Crawler/wiki/Diagrama-de-Casos-de-Uso)
 ---
 * [Especificação | CSU001 - Buscar Páginas](https://github.com/ThauanViana/Projeto---Web-Crawler/wiki/CSU001-%E2%80%90-Buscar-p%C3%A1ginas)
-* [Especificação | CSU002 - Quitar dívida ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU002-%E2%80%90-Quitar-d%C3%ADvida)
-* [Especificação | CSU003 - Renovar](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU003-%E2%80%90-Renovar)
-* [Especificação | CSU004 - Alugar](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU004-%E2%80%90-Alugar)
-* [Especificação | CSU005 - Devolver](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU005-%E2%80%90--Devolver)
-* [Especificação | CSU006 - Consultar](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU006-%E2%80%90-Consultar)
-* [Especificação | CSU007 - Cadastrar livro](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU007-%E2%80%90--Cadastrar-livro)
-* [Especificação | CSU008 - Autenticar](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU008-%E2%80%90--Autenticar)
 ---
 * [Diagrama de Classes ](https://github.com/ThauanViana/Projeto---Web-Crawler/wiki/Diagrama-de-Classes)
 ---

@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki)
 ---
-* [Diagrama de Casos de Uso](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Diagrama-de-Casos-de-Uso)
+* [Diagrama de Casos de Uso](https://github.com/ThauanViana/Projeto---Web-Crawler/wiki/Diagrama-de-Casos-de-Uso)
 ---
 * [Especificação | CSU001 - Buscar Páginas](https://github.com/ThauanViana/Projeto---Web-Crawler/wiki/CSU001-%E2%80%90-Buscar-p%C3%A1ginas)
 * [Especificação | CSU002 - Quitar dívida ](https://github.com/ThauanViana/Projeto---Sistema-Biblioteca/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU002-%E2%80%90-Quitar-d%C3%ADvida)
